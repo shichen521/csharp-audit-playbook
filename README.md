@@ -1,7 +1,7 @@
 # C# / ASP.NET 代码审计清单（可落地版）
 
 > 定位：给审计员一份"先扫什么、扫完人工复核什么"的清单，不替代 CodeQL/Semgrep 扫描，也不替代对业务逻辑的理解。
-> 配套规则：https://github.com/shichen521/semgrep-csharp-rules（2 条已测试的 Semgrep 规则）。
+> 配套规则：https://github.com/shichen521/semgrep-csharp-rules（6 条已测试的 Semgrep 规则：TLS 证书校验绕过、请求校验关闭、BinaryFormatter 反序列化、MD5/SHA1、硬编码凭据、Cookie 标志）。
 
 ## 0. 使用方式
 
